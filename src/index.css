@@ -1,0 +1,11 @@
+@import "tailwindcss";
+
+/* Brand defaults */
+body {
+  background-color: #0b0f14;
+  color: #e5e7eb;
+}
+
+html {
+  scroll-behavior: smooth;
+}
